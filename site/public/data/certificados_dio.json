@@ -1,0 +1,2922 @@
+[
+  {
+    "arquivo": "Certificado DIO 1.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Bootcamps DIO: Educação Gratuita e Empregabilidade Juntas",
+    "carga_horaria": 1,
+    "data_emissao": "25 de Dezembro de 2023",
+    "codigo_validacao": "BA4E37A8"
+  },
+  {
+    "arquivo": "Certificado DIO 2.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução à Programação e Pensamento Computacional",
+    "carga_horaria": 5,
+    "data_emissao": "26 de Dezembro de 2023",
+    "codigo_validacao": "C6A4A0DD"
+  },
+  {
+    "arquivo": "Certificado DIO 3.pdf",
+    "tipo": "Curso",
+    "titulo": "Aula Inaugural - Decola Tech 2024",
+    "carga_horaria": 2,
+    "data_emissao": "26 de Dezembro de 2023",
+    "codigo_validacao": "6CB83442"
+  },
+  {
+    "arquivo": "Certificado DIO 4.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução à Lógica de Programação e Pensamento Computacional",
+    "carga_horaria": 8,
+    "data_emissao": "26 de Dezembro de 2023",
+    "codigo_validacao": "EE77DBA9"
+  },
+  {
+    "arquivo": "Certificado DIO 5.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao .NET",
+    "carga_horaria": 2,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "F3EB1480"
+  },
+  {
+    "arquivo": "Certificado DIO 6.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução as IDEs e Configuração de Ambiente .NET",
+    "carga_horaria": 2,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "5CC636F7"
+  },
+  {
+    "arquivo": "Certificado DIO 7.pdf",
+    "tipo": "Curso",
+    "titulo": "Sintaxe e Tipos de Dados em C#",
+    "carga_horaria": 3,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "A98A5F57"
+  },
+  {
+    "arquivo": "Certificado DIO 8.pdf",
+    "tipo": "Curso",
+    "titulo": "Tipos de Operadores em C#",
+    "carga_horaria": 3,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "49FA8AD7"
+  },
+  {
+    "arquivo": "Certificado DIO 9.pdf",
+    "tipo": "Curso",
+    "titulo": "Operadores Aritméticos em C#",
+    "carga_horaria": 2,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "4E41911E"
+  },
+  {
+    "arquivo": "Certificado DIO 10.pdf",
+    "tipo": "Curso",
+    "titulo": "Conhecendo as Estruturas de Repetição em C#",
+    "carga_horaria": 2,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "85F7D0D4"
+  },
+  {
+    "arquivo": "Certificado DIO 11.pdf",
+    "tipo": "Curso",
+    "titulo": "Propriedades, Métodos e Construtores com C#",
+    "carga_horaria": 3,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "C9F23393"
+  },
+  {
+    "arquivo": "Certificado DIO 12.pdf",
+    "tipo": "Curso",
+    "titulo": "Manipulando Valores com C#",
+    "carga_horaria": 2,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "E5E1D407"
+  },
+  {
+    "arquivo": "Certificado DIO 13.pdf",
+    "tipo": "Curso",
+    "titulo": "Versionamento de Código com Git e GitHub",
+    "carga_horaria": 2,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "834F6FCA"
+  },
+  {
+    "arquivo": "Certificado DIO 14.pdf",
+    "tipo": "Curso",
+    "titulo": "Exceções e Coleções com C#",
+    "carga_horaria": 2,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "51A89F95"
+  },
+  {
+    "arquivo": "Certificado DIO 15.pdf",
+    "tipo": "Curso",
+    "titulo": "Desafios de Projetos: Crie Um Portfólio Vencedor",
+    "carga_horaria": 1,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "BB61498D"
+  },
+  {
+    "arquivo": "Certificado DIO 16.pdf",
+    "tipo": "Curso",
+    "titulo": "Desafios de Código: Aperfeiçoe Sua Lógica e Pensamento Computacional",
+    "carga_horaria": 1,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "26090A58"
+  },
+  {
+    "arquivo": "Certificado DIO 17.pdf",
+    "tipo": "Curso",
+    "titulo": "Convenções C# Com Desafios de Código",
+    "carga_horaria": 6,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "CA68DEF4"
+  },
+  {
+    "arquivo": "Certificado DIO 18.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução, Abstração e Encapsulamento com C#",
+    "carga_horaria": 2,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "10E177F6"
+  },
+  {
+    "arquivo": "Certificado DIO 19.pdf",
+    "tipo": "Curso",
+    "titulo": "Herança e Polimorfismo com C#",
+    "carga_horaria": 2,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "2E5F4C37"
+  },
+  {
+    "arquivo": "Certificado DIO 20.pdf",
+    "tipo": "Curso",
+    "titulo": "Classes Abstratas e Interfaces com C#",
+    "carga_horaria": 3,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "784D2401"
+  },
+  {
+    "arquivo": "Certificado DIO 21.pdf",
+    "tipo": "Curso",
+    "titulo": "Dominando a Linguagem de Programação C#",
+    "carga_horaria": 28,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "BE021D08"
+  },
+  {
+    "arquivo": "Certificado DIO 22.pdf",
+    "tipo": "Curso",
+    "titulo": "Construindo um Sistema para um Estacionamento com C#",
+    "carga_horaria": 2,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "60062C45"
+  },
+  {
+    "arquivo": "Certificado DIO 23.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um Sistema e Abstraindo um Celular com POO em C#",
+    "carga_horaria": 2,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "8B1E02BE"
+  },
+  {
+    "arquivo": "Certificado DIO 24.pdf",
+    "tipo": "Curso",
+    "titulo": "Testes Unitários com C#",
+    "carga_horaria": 3,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "20AE5996"
+  },
+  {
+    "arquivo": "Certificado DIO 25.pdf",
+    "tipo": "Curso",
+    "titulo": "Implementando Validações de Testes Unitários com C#",
+    "carga_horaria": 1,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "FD27568C"
+  },
+  {
+    "arquivo": "Certificado DIO 26.pdf",
+    "tipo": "Curso",
+    "titulo": "Orientação a Objetos com C#",
+    "carga_horaria": 13,
+    "data_emissao": "27 de Dezembro de 2023",
+    "codigo_validacao": "650069CF"
+  },
+  {
+    "arquivo": "Certificado DIO 27.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Avalie este Bootcamp",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "ADE9CDAF"
+  },
+  {
+    "arquivo": "Certificado DIO 28 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Decola Tech 2024",
+    "carga_horaria": 73,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "6372E760"
+  },
+  {
+    "arquivo": "Certificado DIO 29.pdf",
+    "tipo": "Curso",
+    "titulo": "Praticando Orientação a Objetos Com Desafios de Código em C#",
+    "carga_horaria": 6,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "300817EB"
+  },
+  {
+    "arquivo": "Certificado DIO 30.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Conhecendo a Formação de Cibersegurança",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "E5A55205"
+  },
+  {
+    "arquivo": "Certificado DIO 31.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Conhecendo a Formação de Cibersegurança",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "5D9DC8C7"
+  },
+  {
+    "arquivo": "Certificado DIO 32.pdf",
+    "tipo": "Curso",
+    "titulo": "Príncipios da Cibersegurança",
+    "carga_horaria": 2,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "8C85F476"
+  },
+  {
+    "arquivo": "Certificado DIO 33.pdf",
+    "tipo": "Curso",
+    "titulo": "Conceitos e Práticas de Sistemas Operacionais e Máquinas Virtuais",
+    "carga_horaria": 2,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "B5E03C58"
+  },
+  {
+    "arquivo": "Certificado DIO 34.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos de Redes de Computadores",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "0D5EBD42"
+  },
+  {
+    "arquivo": "Certificado DIO 35.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução à Deep Web e Anonimato",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "8AF31ABF"
+  },
+  {
+    "arquivo": "Certificado DIO 36.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares: Fundamentos de Cibersegurança",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "D2737C9B"
+  },
+  {
+    "arquivo": "Certificado DIO 37.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos de Cibersegurança",
+    "carga_horaria": 7,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "44E2124E"
+  },
+  {
+    "arquivo": "Certificado DIO 38.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos de Testes de Invasão (Pentest)",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "7CFCD73D"
+  },
+  {
+    "arquivo": "Certificado DIO 39.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução à Coleta e Análise de Segurança Cibernética",
+    "carga_horaria": 2,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "9CD99F6D"
+  },
+  {
+    "arquivo": "Certificado DIO 40.pdf",
+    "tipo": "Curso",
+    "titulo": "Tópicos em Engenharia Social",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "2DBAF53F"
+  },
+  {
+    "arquivo": "Certificado DIO 41.pdf",
+    "tipo": "Curso",
+    "titulo": "Conceitos e Técnicas de Varredura de Rede",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "943956BE"
+  },
+  {
+    "arquivo": "Certificado DIO 42.pdf",
+    "tipo": "Curso",
+    "titulo": "Princípios de Enumeração e Exploração de Vulnerabilidades",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "1A472937"
+  },
+  {
+    "arquivo": "Certificado DIO 43.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares: Pentest e Busca de Vulnerabilidades",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "D6A0A04F"
+  },
+  {
+    "arquivo": "Certificado DIO 44.pdf",
+    "tipo": "Curso",
+    "titulo": "Técnicas de Exploração de Vulnerabilidades",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "4E10597A"
+  },
+  {
+    "arquivo": "Certificado DIO 45.pdf",
+    "tipo": "Curso",
+    "titulo": "Pós-Exploração em Sistemas Comprometidos",
+    "carga_horaria": 2,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "E84944C5"
+  },
+  {
+    "arquivo": "Certificado DIO 46.pdf",
+    "tipo": "Curso",
+    "titulo": "Man in the Middle: Ataques e Mitigações",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "65A19239"
+  },
+  {
+    "arquivo": "Certificado DIO 47.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - Exploração e Pós Exploração",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "8F183045"
+  },
+  {
+    "arquivo": "Certificado DIO 48.pdf",
+    "tipo": "Curso",
+    "titulo": "Entendendo um Ransomware na Prática com Python",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "FD8065CA"
+  },
+  {
+    "arquivo": "Certificado DIO 49.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Avalie a Formação Cybersecurity Specialist",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "E9A59A7F"
+  },
+  {
+    "arquivo": "Certificado DIO 50.pdf",
+    "tipo": "Curso",
+    "titulo": "Exploração de Vulnerabilidade e Pós-Exploração",
+    "carga_horaria": 7,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "F2D8391F"
+  },
+  {
+    "arquivo": "Certificado DIO 51.pdf",
+    "tipo": "Curso",
+    "titulo": "Criação de um Phishing com o Kali Linux",
+    "carga_horaria": 1,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "A2EAE39F"
+  },
+  {
+    "arquivo": "Certificado DIO 52.pdf",
+    "tipo": "Curso",
+    "titulo": "Testes de Invasão e Busca Por Vulnerabilidades",
+    "carga_horaria": 8,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "9635AC0E"
+  },
+  {
+    "arquivo": "Certificado DIO 53 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Formação Cybersecurity Specialist",
+    "carga_horaria": 22,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "159D27CC"
+  },
+  {
+    "arquivo": "Certificado DIO 54.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao TypeScript",
+    "carga_horaria": 3,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "D31D30C8"
+  },
+  {
+    "arquivo": "Certificado DIO 55.pdf",
+    "tipo": "Curso",
+    "titulo": "Programação Orientada a Objetos com TypeScript",
+    "carga_horaria": 2,
+    "data_emissao": "28 de Dezembro de 2023",
+    "codigo_validacao": "883AF272"
+  },
+  {
+    "arquivo": "Certificado DIO 56.pdf",
+    "tipo": "Curso",
+    "titulo": "Construindo Uma App Simples de Banco Com TypeScript",
+    "carga_horaria": 1,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "AF90090B"
+  },
+  {
+    "arquivo": "Certificado DIO 57.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares: Fundamentos do TypeScript",
+    "carga_horaria": 1,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "5D6DA163"
+  },
+  {
+    "arquivo": "Certificado DIO 58.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos do TypeScript",
+    "carga_horaria": 8,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "0A02954E"
+  },
+  {
+    "arquivo": "Certificado DIO 59.pdf",
+    "tipo": "Curso",
+    "titulo": "Mentoria 06: TypeScript - Início prático",
+    "carga_horaria": 2,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "07171355"
+  },
+  {
+    "arquivo": "Certificado DIO 60.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao React Com TypeScript",
+    "carga_horaria": 2,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "E4612BDE"
+  },
+  {
+    "arquivo": "Certificado DIO 61.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando Páginas com React e TypeScript",
+    "carga_horaria": 2,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "E386B101"
+  },
+  {
+    "arquivo": "Certificado DIO 62.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando uma Homepage com React",
+    "carga_horaria": 1,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "9FD19D5F"
+  },
+  {
+    "arquivo": "Certificado DIO 63.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares: Introdução ao React com TypeScript",
+    "carga_horaria": 1,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "46A67E8E"
+  },
+  {
+    "arquivo": "Certificado DIO 64.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao React com TypeScript",
+    "carga_horaria": 7,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "B479AB71"
+  },
+  {
+    "arquivo": "Certificado DIO 65.pdf",
+    "tipo": "Curso",
+    "titulo": "Manipulando Estado e Consumindo APIs no React com TypeScript",
+    "carga_horaria": 2,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "D9555766"
+  },
+  {
+    "arquivo": "Certificado DIO 66.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando Com Rotas no React",
+    "carga_horaria": 2,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "405FB56D"
+  },
+  {
+    "arquivo": "Certificado DIO 67.pdf",
+    "tipo": "Curso",
+    "titulo": "Manipulando Estados Globais No React",
+    "carga_horaria": 2,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "30D841E6"
+  },
+  {
+    "arquivo": "Certificado DIO 68.pdf",
+    "tipo": "Curso",
+    "titulo": "Local Storage com React",
+    "carga_horaria": 2,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "E35BF0D7"
+  },
+  {
+    "arquivo": "Certificado DIO 69.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando a Página Com os Detalhes do Usuário Com React",
+    "carga_horaria": 1,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "68C4EDCD"
+  },
+  {
+    "arquivo": "Certificado DIO 70.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares: Conceitos Avançados de React com TypeScript",
+    "carga_horaria": 1,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "7EDE56FE"
+  },
+  {
+    "arquivo": "Certificado DIO 71.pdf",
+    "tipo": "Curso",
+    "titulo": "Conceitos Avançados de React com TypeScript",
+    "carga_horaria": 11,
+    "data_emissao": "29 de Dezembro de 2023",
+    "codigo_validacao": "8B9CAF40"
+  },
+  {
+    "arquivo": "Certificado DIO 72.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando Uma Aplicação Com Node e TypeScript",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "593350D2"
+  },
+  {
+    "arquivo": "Certificado DIO 73.pdf",
+    "tipo": "Curso",
+    "titulo": "Testando Uma Aplicação Node",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "E3A49A91"
+  },
+  {
+    "arquivo": "Certificado DIO 74.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando a API do Dio Bank Com Node",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "A636A805"
+  },
+  {
+    "arquivo": "Certificado DIO 75.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - Introdução ao Node com TypeScript",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "54937635"
+  },
+  {
+    "arquivo": "Certificado DIO 76.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao Node com TypeScript",
+    "carga_horaria": 7,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "D33D7BFB"
+  },
+  {
+    "arquivo": "Certificado DIO 77.pdf",
+    "tipo": "Curso",
+    "titulo": "Persistindo dados com TypeORM no Node",
+    "carga_horaria": 3,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "013D74ED"
+  },
+  {
+    "arquivo": "Certificado DIO 78.pdf",
+    "tipo": "Curso",
+    "titulo": "Autenticação com JWT com Node e TypeScript",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "B4605EF8"
+  },
+  {
+    "arquivo": "Certificado DIO 79.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares: Conceitos Avançados de Node com TypeScript",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "8C956451"
+  },
+  {
+    "arquivo": "Certificado DIO 80.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Avalie a Formação TypeScript Fullstack Developer",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "B90D1899"
+  },
+  {
+    "arquivo": "Certificado DIO 81.pdf",
+    "tipo": "Curso",
+    "titulo": "Conceitos Avançados de Node com TypeScript",
+    "carga_horaria": 8,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "FF11B6CC"
+  },
+  {
+    "arquivo": "Certificado DIO 82 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Formação TypeScript Fullstack Developer",
+    "carga_horaria": 44,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "B4C9EF02"
+  },
+  {
+    "arquivo": "Certificado DIO 83.pdf",
+    "tipo": "Curso",
+    "titulo": "Contribuindo em um Projeto Open Source no GitHub",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "11B66EE4"
+  },
+  {
+    "arquivo": "Certificado DIO 84.pdf",
+    "tipo": "Curso",
+    "titulo": "Aula Inaugural - Desenvolvimento FrontEnd com Angular",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "200457F0"
+  },
+  {
+    "arquivo": "Certificado DIO 85.pdf",
+    "tipo": "Curso",
+    "titulo": "Princípios de Desenvolvimento Colaborativo",
+    "carga_horaria": 6,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "8C10D37E"
+  },
+  {
+    "arquivo": "Certificado DIO 86.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução a Criação de Websites com HTML5 e CSS3",
+    "carga_horaria": 6,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "C2E79CAF"
+  },
+  {
+    "arquivo": "Certificado DIO 87.pdf",
+    "tipo": "Curso",
+    "titulo": "Primeiros Passos Com JavaScript",
+    "carga_horaria": 3,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "3ABB037A"
+  },
+  {
+    "arquivo": "Certificado DIO 88.pdf",
+    "tipo": "Curso",
+    "titulo": "Conhecendo Funções JavaScript",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "3225DD39"
+  },
+  {
+    "arquivo": "Certificado DIO 89.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando Objetos e Classes em JavaScript",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "09DE68F6"
+  },
+  {
+    "arquivo": "Certificado DIO 90.pdf",
+    "tipo": "Curso",
+    "titulo": "Arrays e Estruturas de Repetição em JavaScript",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "E77BD1D7"
+  },
+  {
+    "arquivo": "Certificado DIO 91.pdf",
+    "tipo": "Curso",
+    "titulo": "Importação e Exportação com JavaScript",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "70B232A8"
+  },
+  {
+    "arquivo": "Certificado DIO 92.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao Desenvolvimento Web com JavaScript",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "7B2D678F"
+  },
+  {
+    "arquivo": "Certificado DIO 93.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um Projeto com HTML/CSS para Listagem de Pokémon",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "A635C118"
+  },
+  {
+    "arquivo": "Certificado DIO 94.pdf",
+    "tipo": "Curso",
+    "titulo": "Dominando o Protocolo HTTP e Integrando com a PokeAPI",
+    "carga_horaria": 4,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "DD4DA917"
+  },
+  {
+    "arquivo": "Certificado DIO 95.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos de Front-End",
+    "carga_horaria": 25,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "5B98407F"
+  },
+  {
+    "arquivo": "Certificado DIO 96.pdf",
+    "tipo": "Curso",
+    "titulo": "Construindo uma Pokédex com JavaScript",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "3994E2E5"
+  },
+  {
+    "arquivo": "Certificado DIO 97.pdf",
+    "tipo": "Curso",
+    "titulo": "Dominando Algoritmos com Desafios de Código JavaScript",
+    "carga_horaria": 5,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "B4320C44"
+  },
+  {
+    "arquivo": "Certificado DIO 98.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando com Web Components no Front-end",
+    "carga_horaria": 3,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "DCAE983D"
+  },
+  {
+    "arquivo": "Certificado DIO 99.pdf",
+    "tipo": "Curso",
+    "titulo": "TypeScript para Angular",
+    "carga_horaria": 3,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "E501DFA7"
+  },
+  {
+    "arquivo": "Certificado DIO 100.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao Ecossistema Angular",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "FF661299"
+  },
+  {
+    "arquivo": "Certificado DIO 101.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando com Componentes Angular",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "7284E44F"
+  },
+  {
+    "arquivo": "Certificado DIO 102.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos do Angular Framework",
+    "carga_horaria": 10,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "3D476D7A"
+  },
+  {
+    "arquivo": "Certificado DIO 103.pdf",
+    "tipo": "Curso",
+    "titulo": "Dominando Algoritmos com Desafios de Código JavaScript",
+    "carga_horaria": 5,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "BEE1D772"
+  },
+  {
+    "arquivo": "Certificado DIO 104.pdf",
+    "tipo": "Curso",
+    "titulo": "LifeCycle Hooks Angular",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "B4165E2C"
+  },
+  {
+    "arquivo": "Certificado DIO 105.pdf",
+    "tipo": "Curso",
+    "titulo": "Single Page Application com Angular",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "575F26C9"
+  },
+  {
+    "arquivo": "Certificado DIO 106.pdf",
+    "tipo": "Curso",
+    "titulo": "Módulos Angular",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "BC4676C9"
+  },
+  {
+    "arquivo": "Certificado DIO 107.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um Blog com Angular",
+    "carga_horaria": 4,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "92DC7AC8"
+  },
+  {
+    "arquivo": "Certificado DIO 108.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando com Rotas no Angular",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "D4F749B1"
+  },
+  {
+    "arquivo": "Certificado DIO 109.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando com Services no Angular",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "22C7E1B0"
+  },
+  {
+    "arquivo": "Certificado DIO 110.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um Clone do BuzzFeed com Angular",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "C0D99E9A"
+  },
+  {
+    "arquivo": "Certificado DIO 111.pdf",
+    "tipo": "Curso",
+    "titulo": "Explorando o Angular Framework",
+    "carga_horaria": 15,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "A1E0D4A6"
+  },
+  {
+    "arquivo": "Certificado DIO 112 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Desenvolvimento Frontend com Angular",
+    "carga_horaria": 68,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "8EA2F22C"
+  },
+  {
+    "arquivo": "Certificado DIO 113.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao Sistema Operacional Linux",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "2E076EDD"
+  },
+  {
+    "arquivo": "Certificado DIO 114.pdf",
+    "tipo": "Curso",
+    "titulo": "Instalando o Linux",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "9569E851"
+  },
+  {
+    "arquivo": "Certificado DIO 115.pdf",
+    "tipo": "Curso",
+    "titulo": "Acesso Remoto a Máquinas Linux",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "EE9A12A8"
+  },
+  {
+    "arquivo": "Certificado DIO 116.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - Introdução ao Linux",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "6BB6C564"
+  },
+  {
+    "arquivo": "Certificado DIO 117.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao Linux",
+    "carga_horaria": 4,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "A2E0A35F"
+  },
+  {
+    "arquivo": "Certificado DIO 118.pdf",
+    "tipo": "Curso",
+    "titulo": "Manipulando Arquivos no Linux",
+    "carga_horaria": 3,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "D766D82E"
+  },
+  {
+    "arquivo": "Certificado DIO 119.pdf",
+    "tipo": "Curso",
+    "titulo": "Gerenciando Usuários no Linux",
+    "carga_horaria": 2,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "DFA6EE2B"
+  },
+  {
+    "arquivo": "Certificado DIO 120.pdf",
+    "tipo": "Curso",
+    "titulo": "Infraestrutura como Código: Script de Criação de Estrutura de Usuários, Diretórios e Permissões",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "5761427B"
+  },
+  {
+    "arquivo": "Certificado DIO 121.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - Linux: Trabalhando com Usuários, Arquivos e Diretórios",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "91120BC1"
+  },
+  {
+    "arquivo": "Certificado DIO 122.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando com Usuários, Arquivos e Diretórios no Linux",
+    "carga_horaria": 7,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "B8C54B72"
+  },
+  {
+    "arquivo": "Certificado DIO 123.pdf",
+    "tipo": "Curso",
+    "titulo": "Gerenciamento de Pacotes Linux",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "F0E00B2E"
+  },
+  {
+    "arquivo": "Certificado DIO 124.pdf",
+    "tipo": "Curso",
+    "titulo": "Gerenciamento de Discos Linux",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "6D2814CB"
+  },
+  {
+    "arquivo": "Certificado DIO 125.pdf",
+    "tipo": "Curso",
+    "titulo": "Copiando Arquivos e Manipulando Processos",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "40DE9E87"
+  },
+  {
+    "arquivo": "Certificado DIO 126.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - Gerenciamento de Pacotes e Discos",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "4E40880C"
+  },
+  {
+    "arquivo": "Certificado DIO 127.pdf",
+    "tipo": "Curso",
+    "titulo": "Gerenciamento de Pacotes e Discos no Linux",
+    "carga_horaria": 4,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "DC788C2C"
+  },
+  {
+    "arquivo": "Certificado DIO 128.pdf",
+    "tipo": "Curso",
+    "titulo": "Servidores de Arquivos com Linux",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "C863A5C6"
+  },
+  {
+    "arquivo": "Certificado DIO 129.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um Servidor Web com Linux",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "8228BAB5"
+  },
+  {
+    "arquivo": "Certificado DIO 130.pdf",
+    "tipo": "Curso",
+    "titulo": "Servidor de Banco de Dados com Linux",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "0B0F33AE"
+  },
+  {
+    "arquivo": "Certificado DIO 131.pdf",
+    "tipo": "Curso",
+    "titulo": "Infraestrutura como Código - Script de Provisionamento de um Servidor Web (Apache)",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "9E8E0FE0"
+  },
+  {
+    "arquivo": "Certificado DIO 132.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - Serviços Linux",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "5A9F971F"
+  },
+  {
+    "arquivo": "Certificado DIO 133.pdf",
+    "tipo": "Curso",
+    "titulo": "Serviços Linux",
+    "carga_horaria": 5,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "94D85C5E"
+  },
+  {
+    "arquivo": "Certificado DIO 134.pdf",
+    "tipo": "Curso",
+    "titulo": "Conhecendo o Linux Desktop",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "6EED1A1E"
+  },
+  {
+    "arquivo": "Certificado DIO 135.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - Linux Desktop: Ferramentas Importantes para o Desenvolvedor",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "BE5B14A3"
+  },
+  {
+    "arquivo": "Certificado DIO 136.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Avalie esta Formação Linux Fundamentals",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "C8EB219C"
+  },
+  {
+    "arquivo": "Certificado DIO 137.pdf",
+    "tipo": "Curso",
+    "titulo": "Linux Desktop: Ferramentas Importantes para o Desenvolvedor",
+    "carga_horaria": 3,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "1E8CF11E"
+  },
+  {
+    "arquivo": "Certificado DIO 138 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Formação Linux Fundamentals",
+    "carga_horaria": 23,
+    "data_emissao": "30 de Dezembro de 2023",
+    "codigo_validacao": "8843D7C9"
+  },
+  {
+    "arquivo": "Certificado DIO 139.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Onboarding: Conhecendo a Formação ChatGPT for Devs",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "1550BA2E"
+  },
+  {
+    "arquivo": "Certificado DIO 140.pdf",
+    "tipo": "Curso",
+    "titulo": "Como Ingressar no Futuro Agora Mesmo com ChatGPT",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "34173D63"
+  },
+  {
+    "arquivo": "Certificado DIO 141.pdf",
+    "tipo": "Curso",
+    "titulo": "Prompts Assertivos para ChatGPT",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "1B68A5EA"
+  },
+  {
+    "arquivo": "Certificado DIO 142.pdf",
+    "tipo": "Curso",
+    "titulo": "Act Commands - Seu ChatGPT como Assistente Virtual",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "C1A3FEEF"
+  },
+  {
+    "arquivo": "Certificado DIO 143.pdf",
+    "tipo": "Curso",
+    "titulo": "Pedi pro ChatGPT Me Entrevistar... E Fui Surpreendido",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "DD86EC54"
+  },
+  {
+    "arquivo": "Certificado DIO 144.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - ChatGPT - O Essencial",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "25766662"
+  },
+  {
+    "arquivo": "Certificado DIO 145.pdf",
+    "tipo": "Curso",
+    "titulo": "ChatGPT - O Essencial",
+    "carga_horaria": 6,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "856D2423"
+  },
+  {
+    "arquivo": "Certificado DIO 146.pdf",
+    "tipo": "Curso",
+    "titulo": "Como Utilizar o ChatGPT para Simular Entrevistas Técnicas",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "616C20D3"
+  },
+  {
+    "arquivo": "Certificado DIO 147.pdf",
+    "tipo": "Curso",
+    "titulo": "Como Utilizar o ChatGPT para Refatorar Códigos",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "D1F5BB50"
+  },
+  {
+    "arquivo": "Certificado DIO 148.pdf",
+    "tipo": "Curso",
+    "titulo": "Como Utilizar o ChatGPT como Copiloto de Programação",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "64151B78"
+  },
+  {
+    "arquivo": "Certificado DIO 149.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - ChatGPT - Uso para Desenvolvedores",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "69582FCF"
+  },
+  {
+    "arquivo": "Certificado DIO 150.pdf",
+    "tipo": "Curso",
+    "titulo": "Integrando o ChatGPT com Node e React",
+    "carga_horaria": 2,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "4A661200"
+  },
+  {
+    "arquivo": "Certificado DIO 151.pdf",
+    "tipo": "Curso",
+    "titulo": "ChatGPT - Uso para Desenvolvedores",
+    "carga_horaria": 6,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "C2F5F261"
+  },
+  {
+    "arquivo": "Certificado DIO 152.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando Artigos Técnicos com ChatGPT e Lexica.art",
+    "carga_horaria": 2,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "9CE005E3"
+  },
+  {
+    "arquivo": "Certificado DIO 153.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um Ebook com ChatGPT & MidJourney",
+    "carga_horaria": 3,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "A7658117"
+  },
+  {
+    "arquivo": "Certificado DIO 154.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um Podcast com I.As",
+    "carga_horaria": 2,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "A69E1ED9"
+  },
+  {
+    "arquivo": "Certificado DIO 155.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - ChatGPT - Criando Sua Autoridade Tech",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "CD1EC557"
+  },
+  {
+    "arquivo": "Certificado DIO 156.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Avalie a Formação ChatGPT for Devs",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "3734AC2A"
+  },
+  {
+    "arquivo": "Certificado DIO 157.pdf",
+    "tipo": "Curso",
+    "titulo": "ChatGPT - Criando Sua Autoridade Tech",
+    "carga_horaria": 9,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "D33C0C22"
+  },
+  {
+    "arquivo": "Certificado DIO 158 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Formação ChatGPT for Devs",
+    "carga_horaria": 18,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "D5971E25"
+  },
+  {
+    "arquivo": "Certificado DIO 159.pdf",
+    "tipo": "Curso",
+    "titulo": "Onboarding - DevOps",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "4BDB59BF"
+  },
+  {
+    "arquivo": "Certificado DIO 160.pdf",
+    "tipo": "Curso",
+    "titulo": "Bem-Vindo(a) à Sua Jornada de DevOps",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "B75503D9"
+  },
+  {
+    "arquivo": "Certificado DIO 161.pdf",
+    "tipo": "Curso",
+    "titulo": "Entendendo O que é DevOps",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "EEDB9CB2"
+  },
+  {
+    "arquivo": "Certificado DIO 162.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao DevSecOps",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "7C9464B3"
+  },
+  {
+    "arquivo": "Certificado DIO 163.pdf",
+    "tipo": "Curso",
+    "titulo": "Qual é a diferença entre SRE e DevOps",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "1DAA1722"
+  },
+  {
+    "arquivo": "Certificado DIO 164.pdf",
+    "tipo": "Curso",
+    "titulo": "Os Seus Primeiros Passos em DevOps",
+    "carga_horaria": 3,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "41EEEBD1"
+  },
+  {
+    "arquivo": "Certificado DIO 165.pdf",
+    "tipo": "Curso",
+    "titulo": "DevOps e Processos de Desenvolvimento de Software",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "D45282B9"
+  },
+  {
+    "arquivo": "Certificado DIO 166.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao DevOps com CI/CD",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "61C5B1D3"
+  },
+  {
+    "arquivo": "Certificado DIO 167.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando seu Primeiro Projeto de DevOps com GitLab",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "5D92B08B"
+  },
+  {
+    "arquivo": "Certificado DIO 168.pdf",
+    "tipo": "Curso",
+    "titulo": "Migrando de Carreira - Desenvolvedor(a) para DevOps",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "2997F187"
+  },
+  {
+    "arquivo": "Certificado DIO 169.pdf",
+    "tipo": "Curso",
+    "titulo": "Aplicando DevOps na Prática",
+    "carga_horaria": 4,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "04D85CE5"
+  },
+  {
+    "arquivo": "Certificado DIO 170.pdf",
+    "tipo": "Curso",
+    "titulo": "Cloud Computing e o DevOps",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "5FA163A6"
+  },
+  {
+    "arquivo": "Certificado DIO 171.pdf",
+    "tipo": "Curso",
+    "titulo": "Infraestrutura como Código no DevOps",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "F9999C30"
+  },
+  {
+    "arquivo": "Certificado DIO 172.pdf",
+    "tipo": "Curso",
+    "titulo": "Conhecendo a Plataforma Azure Cloud e Azure DevOps",
+    "carga_horaria": 4,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "388C3E0C"
+  },
+  {
+    "arquivo": "Certificado DIO 173.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos de Cloud Computing e Azure DevOps",
+    "carga_horaria": 7,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "0690A543"
+  },
+  {
+    "arquivo": "Certificado DIO 174.pdf",
+    "tipo": "Curso",
+    "titulo": "Entendendo na Prática a Cultura DevOps com Azure DevOps",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "08623304"
+  },
+  {
+    "arquivo": "Certificado DIO 175.pdf",
+    "tipo": "Curso",
+    "titulo": "Como se Tornar um Profissional de DevOps",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "CB9DCA73"
+  },
+  {
+    "arquivo": "Certificado DIO 176.pdf",
+    "tipo": "Curso",
+    "titulo": "Mercado e Carreira DevOps no Brasil e no Mundo",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "62CD9EFF"
+  },
+  {
+    "arquivo": "Certificado DIO 177.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Materiais Complementares: Formação DevOps Fundamentals",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "55383177"
+  },
+  {
+    "arquivo": "Certificado DIO 178.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Avalie a Formação de DevOps Fundamentals",
+    "carga_horaria": 1,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "94FEF5DA"
+  },
+  {
+    "arquivo": "Certificado DIO 179.pdf",
+    "tipo": "Curso",
+    "titulo": "Mercado e Carreira DevOps",
+    "carga_horaria": 4,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "A45304C3"
+  },
+  {
+    "arquivo": "Certificado DIO 180 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Formação DevOps Fundamentals",
+    "carga_horaria": 14,
+    "data_emissao": "31 de Dezembro de 2023",
+    "codigo_validacao": "71490105"
+  },
+  {
+    "arquivo": "Certificado DIO 181.pdf",
+    "tipo": "Curso",
+    "titulo": "Entendendo o Conceito de Web3",
+    "carga_horaria": 1,
+    "data_emissao": "01 de Janeiro de 2024",
+    "codigo_validacao": "9E15124D"
+  },
+  {
+    "arquivo": "Certificado DIO 182.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução e Visão Geral Sobre Web3",
+    "carga_horaria": 1,
+    "data_emissao": "01 de Janeiro de 2024",
+    "codigo_validacao": "DAFCFE25"
+  },
+  {
+    "arquivo": "Certificado DIO 183.pdf",
+    "tipo": "Curso",
+    "titulo": "Visão Geral Sobre Blockchain",
+    "carga_horaria": 5,
+    "data_emissao": "01 de Janeiro de 2024",
+    "codigo_validacao": "D979442D"
+  },
+  {
+    "arquivo": "Certificado DIO 184.pdf",
+    "tipo": "Curso",
+    "titulo": "Token Fungível",
+    "carga_horaria": 3,
+    "data_emissao": "01 de Janeiro de 2024",
+    "codigo_validacao": "ABBB8BB4"
+  },
+  {
+    "arquivo": "Certificado DIO 185.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando o Seu Primeiro Token do Zero",
+    "carga_horaria": 1,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "B87696F3"
+  },
+  {
+    "arquivo": "Certificado DIO 186.pdf",
+    "tipo": "Curso",
+    "titulo": "Os Famosos NFTs",
+    "carga_horaria": 3,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "DED0868C"
+  },
+  {
+    "arquivo": "Certificado DIO 187.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - Blockchain e Tokens",
+    "carga_horaria": 1,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "F720FD9C"
+  },
+  {
+    "arquivo": "Certificado DIO 188.pdf",
+    "tipo": "Curso",
+    "titulo": "Decentralized Autonomous Organizations (DAO)",
+    "carga_horaria": 2,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "94EF28DD"
+  },
+  {
+    "arquivo": "Certificado DIO 189.pdf",
+    "tipo": "Curso",
+    "titulo": "Decentralized Finance​ (DeFi)",
+    "carga_horaria": 3,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "68C876D0"
+  },
+  {
+    "arquivo": "Certificado DIO 190.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares: Web3 e Descentralização",
+    "carga_horaria": 1,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "F5C5F776"
+  },
+  {
+    "arquivo": "Certificado DIO 191.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um NFT na Prática",
+    "carga_horaria": 1,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "8D3BE35D"
+  },
+  {
+    "arquivo": "Certificado DIO 192.pdf",
+    "tipo": "Curso",
+    "titulo": "Blockchain e Tokens",
+    "carga_horaria": 15,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "951B5365"
+  },
+  {
+    "arquivo": "Certificado DIO 193.pdf",
+    "tipo": "Curso",
+    "titulo": "Web3 e Descentralização",
+    "carga_horaria": 7,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "7733FEAE"
+  },
+  {
+    "arquivo": "Certificado DIO 194.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando uma DAO",
+    "carga_horaria": 1,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "B7FBCAD0"
+  },
+  {
+    "arquivo": "Certificado DIO 195.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao Metaverso",
+    "carga_horaria": 2,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "89588B91"
+  },
+  {
+    "arquivo": "Certificado DIO 196.pdf",
+    "tipo": "Curso",
+    "titulo": "Conhecendo o Mercado e Oportunidades Web3",
+    "carga_horaria": 2,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "55FBB289"
+  },
+  {
+    "arquivo": "Certificado DIO 197.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares: Metaverso e Mercado Web3",
+    "carga_horaria": 1,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "731AC8E3"
+  },
+  {
+    "arquivo": "Certificado DIO 198.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Avalie a Formação Web3 Fundamentals",
+    "carga_horaria": 1,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "24DC3862"
+  },
+  {
+    "arquivo": "Certificado DIO 199.pdf",
+    "tipo": "Curso",
+    "titulo": "Metaverso e Mercado Web3",
+    "carga_horaria": 6,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "82266975"
+  },
+  {
+    "arquivo": "Certificado DIO 200 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Formação Web3 Fundamentals",
+    "carga_horaria": 28,
+    "data_emissao": "02 de Janeiro de 2024",
+    "codigo_validacao": "12AF7DC8"
+  },
+  {
+    "arquivo": "Certificado DIO 201.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução Prática a Computação em Nuvem Usando AWS",
+    "carga_horaria": 2,
+    "data_emissao": "04 de Janeiro de 2024",
+    "codigo_validacao": "27E4BB0D"
+  },
+  {
+    "arquivo": "Certificado DIO 202.pdf",
+    "tipo": "Curso",
+    "titulo": "Primeiros Passos com AWS",
+    "carga_horaria": 2,
+    "data_emissao": "04 de Janeiro de 2024",
+    "codigo_validacao": "9D4F0DA5"
+  },
+  {
+    "arquivo": "Certificado DIO 203.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Boas-vindas a Formação Rumo à Certificação AWS Cloud Practitioner",
+    "carga_horaria": 1,
+    "data_emissao": "04 de Janeiro de 2024",
+    "codigo_validacao": "F9027056"
+  },
+  {
+    "arquivo": "Certificado DIO 204.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao Exame de Certificação AWS Cloud Practitioner",
+    "carga_horaria": 1,
+    "data_emissao": "04 de Janeiro de 2024",
+    "codigo_validacao": "83169E55"
+  },
+  {
+    "arquivo": "Certificado DIO 205.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao Conceito de Cloud",
+    "carga_horaria": 1,
+    "data_emissao": "04 de Janeiro de 2024",
+    "codigo_validacao": "6F298018"
+  },
+  {
+    "arquivo": "Certificado DIO 206.pdf",
+    "tipo": "Curso",
+    "titulo": "Infraestrutura Global AWS",
+    "carga_horaria": 1,
+    "data_emissao": "04 de Janeiro de 2024",
+    "codigo_validacao": "E3818045"
+  },
+  {
+    "arquivo": "Certificado DIO 207.pdf",
+    "tipo": "Curso",
+    "titulo": "Materiais Complementares - Primeiros Passos Rumo à Certificação AWS Cloud Practitioner",
+    "carga_horaria": 1,
+    "data_emissao": "04 de Janeiro de 2024",
+    "codigo_validacao": "0C8B5462"
+  },
+  {
+    "arquivo": "Certificado DIO 208.pdf",
+    "tipo": "Curso",
+    "titulo": "Primeiros Passos Rumo à Certificação AWS Cloud Practitioner",
+    "carga_horaria": 5,
+    "data_emissao": "04 de Janeiro de 2024",
+    "codigo_validacao": "1FCE33D0"
+  },
+  {
+    "arquivo": "Certificado DIO 209.pdf",
+    "tipo": "Curso",
+    "titulo": "Computação em AWS",
+    "carga_horaria": 1,
+    "data_emissao": "04 de Janeiro de 2024",
+    "codigo_validacao": "71C90184"
+  },
+  {
+    "arquivo": "Certificado DIO 210.pdf",
+    "tipo": "Curso",
+    "titulo": "Conceitos Fundamentais de IA",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "8E1E5110"
+  },
+  {
+    "arquivo": "Certificado DIO 211.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos do Aprendizado de Máquina",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "E283D5CE"
+  },
+  {
+    "arquivo": "Certificado DIO 212.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução à IA",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "84C6466B"
+  },
+  {
+    "arquivo": "Certificado DIO 213.pdf",
+    "tipo": "Curso",
+    "titulo": "Conceitos de Visão Computacional",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "6E547B2E"
+  },
+  {
+    "arquivo": "Certificado DIO 214.pdf",
+    "tipo": "Curso",
+    "titulo": "Conceitos de Processamento de Linguagem Natural",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "638D170C"
+  },
+  {
+    "arquivo": "Certificado DIO 215.pdf",
+    "tipo": "Curso",
+    "titulo": "Inteligência de Documentos de IA do Azure",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "A6A787D9"
+  },
+  {
+    "arquivo": "Certificado DIO 216.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando com Machine Learning na Prática no Azure ML",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "8198A808"
+  },
+  {
+    "arquivo": "Certificado DIO 217.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao Aprendizado de Máquina",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "ED115F68"
+  },
+  {
+    "arquivo": "Certificado DIO 218.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando meu primeiro projeto internacional: Desafios de um desenvolvedor",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "DC910DEC"
+  },
+  {
+    "arquivo": "Certificado DIO 219.pdf",
+    "tipo": "Curso",
+    "titulo": "edes em AWS",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "6A151A81"
+  },
+  {
+    "arquivo": "Certificado DIO 220.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "econhecimento Facial e transformação de imagens em Dados no Azure ML",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "813823BF"
+  },
+  {
+    "arquivo": "Certificado DIO 221.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando com Visão Computacional",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "C080DF54"
+  },
+  {
+    "arquivo": "Certificado DIO 222.pdf",
+    "tipo": "Curso",
+    "titulo": "Análise de Sentimentos com Language Studio no Azure AI",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "D28B5879"
+  },
+  {
+    "arquivo": "Certificado DIO 223.pdf",
+    "tipo": "Curso",
+    "titulo": "Processamento de Linguagem Natural",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "F11C80F4"
+  },
+  {
+    "arquivo": "Certificado DIO 224.pdf",
+    "tipo": "Curso",
+    "titulo": "Azure Cognitive Search: Utilizando AI Search para indexação e consulta de Dados",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "D5483C01"
+  },
+  {
+    "arquivo": "Certificado DIO 225.pdf",
+    "tipo": "Curso",
+    "titulo": "Inteligência de Documentos e Mineração de Conhecimento",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "0E648618"
+  },
+  {
+    "arquivo": "Certificado DIO 226.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos da IA Generativa",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "C7C7DAA0"
+  },
+  {
+    "arquivo": "Certificado DIO 227.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos do Serviço Azure OpenAI",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Janeiro de 2024",
+    "codigo_validacao": "B3BAEC9D"
+  },
+  {
+    "arquivo": "Certificado DIO 228.pdf",
+    "tipo": "Curso",
+    "titulo": "Getting Ready for an International Career",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Janeiro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 229.pdf",
+    "tipo": "Curso",
+    "titulo": "Hands-On: Cracking the Code Interview – Solving Code and System Design Challenges",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Janeiro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 230.pdf",
+    "tipo": "Curso",
+    "titulo": "Deploying a Solution on AWS with Lambda, ECR, ECS, Redis and Webhooks",
+    "carga_horaria": 1,
+    "data_emissao": "30 de Janeiro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 231.pdf",
+    "tipo": "Curso",
+    "titulo": "Aceleração Internacional - System Design Skills with AWS",
+    "carga_horaria": 3,
+    "data_emissao": "30 de Janeiro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 232 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Aceleração Internacional - System Design with AWS",
+    "carga_horaria": 3,
+    "data_emissao": "30 de Janeiro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 233.pdf",
+    "tipo": "Curso",
+    "titulo": "Aula Inaugural - Microsoft Azure AI Fundamentals",
+    "carga_horaria": 2,
+    "data_emissao": "07 de Fevereiro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 234.pdf",
+    "tipo": "Curso",
+    "titulo": "Princípios de IA e Desenvolvimento de Software",
+    "carga_horaria": 10,
+    "data_emissao": "07 de Fevereiro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 235.pdf",
+    "tipo": "Curso",
+    "titulo": "Explorando os Recursos de IA Generativa com Copilot e OpenAI",
+    "carga_horaria": 1,
+    "data_emissao": "07 de Fevereiro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 236.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando com IA Generativa",
+    "carga_horaria": 4,
+    "data_emissao": "07 de Fevereiro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 237 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Microsoft Azure AI Fundamentals",
+    "carga_horaria": 35,
+    "data_emissao": "07 de Fevereiro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 238.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução à Criação de Prompts Inteligentes com a Microsoft",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 239.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução à Inteligência Artificial",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 240.pdf",
+    "tipo": "Curso",
+    "titulo": "Aplicações e Impacto da IA no Mundo Atual",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 241.pdf",
+    "tipo": "Curso",
+    "titulo": "Aplicações Práticas da Inteligência Artificial",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 242.pdf",
+    "tipo": "Curso",
+    "titulo": "Algoritmos e Aprendizado de Máquina",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 243.pdf",
+    "tipo": "Curso",
+    "titulo": "Processamento de Linguagem Natural",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 244.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução a Modelos de Linguagem Baseados em Transformers",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 245.pdf",
+    "tipo": "Curso",
+    "titulo": "Visão Computacional",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 246.pdf",
+    "tipo": "Curso",
+    "titulo": "O que são IAs Generativas",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 247.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos de IAs Generativas e NLP",
+    "carga_horaria": 9,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 248.pdf",
+    "tipo": "Curso",
+    "titulo": "Natural ou Fake Natty? Como Vencer na Era das IAs Generativas!",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 249.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução à Engenharia de Prompts",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 250.pdf",
+    "tipo": "Curso",
+    "titulo": "Técnicas de Engenharia de Prompt",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 251.pdf",
+    "tipo": "Curso",
+    "titulo": "Escrevendo Prompts Eficazes",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 252.pdf",
+    "tipo": "Curso",
+    "titulo": "Técnicas de Criação de Prompts",
+    "carga_horaria": 7,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 253.pdf",
+    "tipo": "Curso",
+    "titulo": "Ferramentas e Plataformas da Microsoft Essenciais para a Engenharia de Prompts",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 254.pdf",
+    "tipo": "Curso",
+    "titulo": "Utilizando Prompts para Gerar íçâ Insights de Relatórios de Vendas e cA",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 255.pdf",
+    "tipo": "Curso",
+    "titulo": "Aplicações Práticas e Ferramentas de IAs",
+    "carga_horaria": 5,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 256.pdf",
+    "tipo": "Curso",
+    "titulo": "Documentando Projetos )&% = - nl 'r'-uc-r[-í *É!: J:Pcs-r olú Automáticos Utilizando IA in an",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 257.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao GitHub Copilot com a Microsoft",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 258.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao GitHub Copilot",
+    "carga_horaria": 5,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 259.pdf",
+    "tipo": "Curso",
+    "titulo": "O que é o GitHub Copilot?",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 260.pdf",
+    "tipo": "Curso",
+    "titulo": "Configurando e Usando o GitHub Copilot",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 261.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao GitHub Copilot",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 262.pdf",
+    "tipo": "Curso",
+    "titulo": "Basesde Prompt Engineering para â [+P) A o GitHub Copilot o",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 263.pdf",
+    "tipo": "Curso",
+    "titulo": "Copilot Chat: Como Utilizar?",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 264.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um Validador de Bandeiras de Cartão de Crédito com o GitHub Copilot",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 265.pdf",
+    "tipo": "Curso",
+    "titulo": "Começando a Usar o GitHub Copilot",
+    "carga_horaria": 6,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 266.pdf",
+    "tipo": "Curso",
+    "titulo": "Copilot, além da IDE",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 267.pdf",
+    "tipo": "Curso",
+    "titulo": "Copilot, além de Gerar Código",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 268.pdf",
+    "tipo": "Curso",
+    "titulo": "Copilot e Licenciamento",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 269.pdf",
+    "tipo": "Curso",
+    "titulo": "IA, Ética e Você",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 270.pdf",
+    "tipo": "Curso",
+    "titulo": "GitHub Copilot para Negócios",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 271.pdf",
+    "tipo": "Curso",
+    "titulo": "Features Exclusivas do Business, Beta e Revisão Final",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 272 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Bootcamp Microsoft Al for Tech - GitHub Copilot",
+    "carga_horaria": 15,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 273.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução a AZ-204 com a Microsoft",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 274.pdf",
+    "tipo": "Curso",
+    "titulo": "Explorando o Serviço de Aplicativo do Azure",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 275.pdf",
+    "tipo": "Curso",
+    "titulo": "Implementando o Azure Functions",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 276.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Live de Lançamento: Bootcamp Microsoft Certification Challenge",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 277.pdf",
+    "tipo": "Curso",
+    "titulo": "Desenvolvimento de Aplicativos Web e Funções no Azure",
+    "carga_horaria": 9,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 278.pdf",
+    "tipo": "Curso",
+    "titulo": "Explorando o Armazenamento de Blobs do Azure",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 279.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando com o Azure Cosmos DB",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 280.pdf",
+    "tipo": "Curso",
+    "titulo": "Armazenamento e Banco de Dados no Azure",
+    "carga_horaria": 5,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 281.pdf",
+    "tipo": "Curso",
+    "titulo": "Implementando Aplicativos de Contêiner no Azure",
+    "carga_horaria": 2,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 282.pdf",
+    "tipo": "Curso",
+    "titulo": "Implementando a Plataforma de Identidade da Microsoft",
+    "carga_horaria": 1,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 283.pdf",
+    "tipo": "Curso",
+    "titulo": "Contêineres e Identidade no Azure",
+    "carga_horaria": 3,
+    "data_emissao": "23 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 284.pdf",
+    "tipo": "Curso",
+    "titulo": "Implementando Soluções de Nuvem Seguras",
+    "carga_horaria": 2,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 285.pdf",
+    "tipo": "Curso",
+    "titulo": "Desenvolvendo Soluções de )&% [+P) A Gerenciamento de API",
+    "carga_horaria": 1,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 286.pdf",
+    "tipo": "Curso",
+    "titulo": "Desenvolvendo Soluções Baseadas em Eventos",
+    "carga_horaria": 2,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 287.pdf",
+    "tipo": "Curso",
+    "titulo": "Desenvolvendo Soluções Baseadas em Mensagem",
+    "carga_horaria": 1,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 288.pdf",
+    "tipo": "Curso",
+    "titulo": "Soluções Baseadas em Eventos e Mensagens",
+    "carga_horaria": 4,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 289.pdf",
+    "tipo": "Curso",
+    "titulo": "Como Fazer o Deploy de uma API )&% na Nuvem na Prática ee",
+    "carga_horaria": 1,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 290.pdf",
+    "tipo": "Curso",
+    "titulo": "Segurança e Gerenciamento de API",
+    "carga_horaria": 5,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 291.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um Microsserviço Serverless para Validação de CPF",
+    "carga_horaria": 1,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 292.pdf",
+    "tipo": "Curso",
+    "titulo": "Solucionando Problemas usando o Application Insights",
+    "carga_horaria": 1,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 293.pdf",
+    "tipo": "Curso",
+    "titulo": "Implementando Cache para Soluções",
+    "carga_horaria": 2,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 294.pdf",
+    "tipo": "Curso",
+    "titulo": "Monitoramento e Cache no Azure",
+    "carga_horaria": 5,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 295.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um Gerenciador de Catálogos da Netflix com Azure Functions e Banco de Dados",
+    "carga_horaria": 2,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 296.pdf",
+    "tipo": "Curso",
+    "titulo": "Simulado Preparatório para o Exame AZ-204",
+    "carga_horaria": 1,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 297.pdf",
+    "tipo": "Curso",
+    "titulo": "Simulado Preparatório para o Exame AZ-204",
+    "carga_horaria": 2,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 298 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Bootcamp Microsoft Certification Challenge t2 AZ-204",
+    "carga_horaria": 22,
+    "data_emissao": "24 de Dezembro de 2024",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 299.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução a Experiência Decola Tech",
+    "carga_horaria": 1,
+    "data_emissao": "24 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 300.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução à Plataforma Java",
+    "carga_horaria": 1,
+    "data_emissao": "24 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 301.pdf",
+    "tipo": "Curso",
+    "titulo": "Ambiente de Desenvolvimento Java",
+    "carga_horaria": 1,
+    "data_emissao": "24 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 302.pdf",
+    "tipo": "Curso",
+    "titulo": "Live de Lançamento - Decola Tech Avanade 2025",
+    "carga_horaria": 1,
+    "data_emissao": "24 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 303.pdf",
+    "tipo": "Curso",
+    "titulo": "Setup de Ambiente Spring",
+    "carga_horaria": 4,
+    "data_emissao": "24 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 304.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução a Aplicações REST",
+    "carga_horaria": 1,
+    "data_emissao": "24 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 305.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução a Spring Framework com Spring Boot",
+    "carga_horaria": 3,
+    "data_emissao": "24 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 306.pdf",
+    "tipo": "Curso",
+    "titulo": "Gerenciando Dependências com Maven e Gradle",
+    "carga_horaria": 3,
+    "data_emissao": "25 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 307.pdf",
+    "tipo": "Curso",
+    "titulo": "Arquitetura de Aplicações REST com Spring Web",
+    "carga_horaria": 3,
+    "data_emissao": "26 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 308.pdf",
+    "tipo": "Curso",
+    "titulo": "Adicionando Segurança a uma API REST com Spring Security",
+    "carga_horaria": 2,
+    "data_emissao": "26 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 309.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando uma API REST Documentada com Spring Web e Swagger",
+    "carga_horaria": 2,
+    "data_emissao": "26 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 310.pdf",
+    "tipo": "Curso",
+    "titulo": "Publicando Sua API REST na Railway",
+    "carga_horaria": 3,
+    "data_emissao": "26 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 311.pdf",
+    "tipo": "Curso",
+    "titulo": "Desenvolvimento de APIs com Spring Framework",
+    "carga_horaria": 19,
+    "data_emissao": "26 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 312.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução a Banco de Dados Relacionais (SQL)",
+    "carga_horaria": 3,
+    "data_emissao": "26 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 313.pdf",
+    "tipo": "Curso",
+    "titulo": "JDBC: Explorando Persistência de Dados com Java",
+    "carga_horaria": 6,
+    "data_emissao": "26 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 314.pdf",
+    "tipo": "Curso",
+    "titulo": "Persistência de Dados com Java, JPA e Hibernate",
+    "carga_horaria": 4,
+    "data_emissao": "26 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 315.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando seu Board de Tarefas com Java",
+    "carga_horaria": 1,
+    "data_emissao": "26 de Fevereiro de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 316.pdf",
+    "tipo": "Curso",
+    "titulo": "Integração de Sistemas com Banco de Dados",
+    "carga_horaria": 15,
+    "data_emissao": "09 de Março de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 317.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução a Angular 17+",
+    "carga_horaria": 1,
+    "data_emissao": "09 de Março de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 318.pdf",
+    "tipo": "Curso",
+    "titulo": "Estrutura de Projetos Angular",
+    "carga_horaria": 2,
+    "data_emissao": "09 de Março de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 319.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução a Angular",
+    "carga_horaria": 13,
+    "data_emissao": "09 de Março de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 320.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando um APP FullStack de Agendamento de Barbearia com Java e Angular",
+    "carga_horaria": 6,
+    "data_emissao": "09 de Março de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 321.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando com Pipes no Angular",
+    "carga_horaria": 1,
+    "data_emissao": "09 de Março de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 322.pdf",
+    "tipo": "Curso",
+    "titulo": "Trabalhando com Guards no Angular",
+    "carga_horaria": 1,
+    "data_emissao": "09 de Março de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 323.pdf",
+    "tipo": "Curso",
+    "titulo": "Construindo Aplicações Angular",
+    "carga_horaria": 21,
+    "data_emissao": "09 de Março de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 324.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Avalie este Bootcamp 2025",
+    "carga_horaria": 1,
+    "data_emissao": "09 de Março de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 325.pdf",
+    "tipo": "Curso",
+    "titulo": "Serviços Cloud com Foco em IA",
+    "carga_horaria": 8,
+    "data_emissao": "09 de Março de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 326 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Decola Tech 2025",
+    "carga_horaria": 67,
+    "data_emissao": "09 de Março de 2025",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 327.pdf",
+    "tipo": "Curso",
+    "titulo": "Bem vindo a Experiência Riachuelo Cibersegurança",
+    "carga_horaria": 1,
+    "data_emissao": "10 de Fevereiro de 2027",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 328.pdf",
+    "tipo": "Curso",
+    "titulo": "A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes",
+    "carga_horaria": 1,
+    "data_emissao": "10 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 329.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos de Modelos de Linguagem de Grande Escala",
+    "carga_horaria": 1,
+    "data_emissao": "10 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 330.pdf",
+    "tipo": "Curso",
+    "titulo": "Aceleresua Aprendizagem com!IA: Explore o Poder do NotebookLM",
+    "carga_horaria": 4,
+    "data_emissao": "10 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 331.pdf",
+    "tipo": "Curso",
+    "titulo": "O Essencial Sobre Linux e Máquinas Virtuais",
+    "carga_horaria": 9,
+    "data_emissao": "10 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 332.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos de Cibersegurança [",
+    "carga_horaria": 7,
+    "data_emissao": "10 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 333.pdf",
+    "tipo": "Curso",
+    "titulo": "Hacking Etico: Vulnerabilidades e Testes de Invasão",
+    "carga_horaria": 8,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 334.pdf",
+    "tipo": "Curso",
+    "titulo": "Simulandoum Ataque de Brute Force de Senhas com Medusa e Kali Linux",
+    "carga_horaria": 2,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 335.pdf",
+    "tipo": "Curso",
+    "titulo": "Avançando na Análise e Proteção de Ataques Cibernéticos",
+    "carga_horaria": 7,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 336.pdf",
+    "tipo": "Curso",
+    "titulo": "Simulandoum Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger",
+    "carga_horaria": 3,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 337.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Bem vindo a Experiência do seu Bootcamp Jornada para o Futuro",
+    "carga_horaria": 1,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 338.pdf",
+    "tipo": "Curso",
+    "titulo": "Utilizando Copilotos de Desenvolvimento de Software",
+    "carga_horaria": 1,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 339.pdf",
+    "tipo": "Curso",
+    "titulo": "Princípios de Desenvolvimento Com Inteligência Artificial",
+    "carga_horaria": 6,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 340.pdf",
+    "tipo": "Curso",
+    "titulo": "Usando IA Como Copiloto para Criar Novas Features no Seu Projeto",
+    "carga_horaria": 1,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 341.pdf",
+    "tipo": "Curso",
+    "titulo": "Bem-Vindo ao Mundo do Node.js t",
+    "carga_horaria": 1,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 342.pdf",
+    "tipo": "Curso",
+    "titulo": "Introduçãoao Node,s t",
+    "carga_horaria": 1,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 343.pdf",
+    "tipo": "Curso",
+    "titulo": "Instalando Ambiente de Desenvolvimento Node.js",
+    "carga_horaria": 1,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 344.pdf",
+    "tipo": "Curso",
+    "titulo": "Inicializando Projetos Node.js t",
+    "carga_horaria": 1,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 345.pdf",
+    "tipo": "Curso",
+    "titulo": "Fundamentos Node.js t",
+    "carga_horaria": 6,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 346.pdf",
+    "tipo": "Curso",
+    "titulo": "Simulador de Corridasdo Mario Kart com Node.js",
+    "carga_horaria": 2,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 347.pdf",
+    "tipo": "Curso",
+    "titulo": "Modularização de Projetos Node.js com Common|]JS",
+    "carga_horaria": 2,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 348.pdf",
+    "tipo": "Curso",
+    "titulo": "Modularização com EcmaScript t Modules",
+    "carga_horaria": 3,
+    "data_emissao": "11 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 349.pdf",
+    "tipo": "Curso",
+    "titulo": "Node Modules L",
+    "carga_horaria": 7,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 350.pdf",
+    "tipo": "Curso",
+    "titulo": "Carrinhode Compras da Shopee com Node.js",
+    "carga_horaria": 2,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 351.pdf",
+    "tipo": "Curso",
+    "titulo": "& Gerenciando Pacotes com Node L",
+    "carga_horaria": 1,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 352.pdf",
+    "tipo": "Curso",
+    "titulo": "NPM Scriptsem Node.js t",
+    "carga_horaria": 1,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 353.pdf",
+    "tipo": "Curso",
+    "titulo": "Gerenciando Variáveis de Ambientes com NPM",
+    "carga_horaria": 1,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 354.pdf",
+    "tipo": "Curso",
+    "titulo": "Gerenciado Pacotes no Node.js t com NPM",
+    "carga_horaria": 5,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 355.pdf",
+    "tipo": "Curso",
+    "titulo": "Criandoum Gerador de QR Codes para E-commerces com Node,.Jjs",
+    "carga_horaria": 2,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 356.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução a TypesScript e t Supersets",
+    "carga_horaria": 1,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 357.pdf",
+    "tipo": "Curso",
+    "titulo": "Como configurar TypeScript em Projetos Node.js",
+    "carga_horaria": 1,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 358.pdf",
+    "tipo": "Curso",
+    "titulo": "Debugging com Node.js t",
+    "carga_horaria": 1,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 359.pdf",
+    "tipo": "Curso",
+    "titulo": "Typescriptpara DevsNode,.js [",
+    "carga_horaria": 4,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 360.pdf",
+    "tipo": "Curso",
+    "titulo": "Introdução ao desenvolvimento de t API",
+    "carga_horaria": 1,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 361.pdf",
+    "tipo": "Curso",
+    "titulo": "Gerenciador de Podcasts - API Node])S Com TypeScript e HTTP Module",
+    "carga_horaria": 2,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 362.pdf",
+    "tipo": "Curso",
+    "titulo": "Criandouma Minimal API da Fórmula 1 com Node.js e Fastify",
+    "carga_horaria": 1,
+    "data_emissao": "12 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 363.pdf",
+    "tipo": "Curso",
+    "titulo": "Criando APIs com Node.js",
+    "carga_horaria": 9,
+    "data_emissao": "13 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 364.pdf",
+    "tipo": "Curso",
+    "titulo": "Recriando a API da Champions League com Node.js e Express",
+    "carga_horaria": 5,
+    "data_emissao": "13 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  },
+  {
+    "arquivo": "Certificado DIO 365 CCB.pdf",
+    "tipo": "Bootcamp/Formação",
+    "titulo": "Jornada Para o Futuro - Node.js",
+    "carga_horaria": 40,
+    "data_emissao": "13 de Fevereiro de 2026",
+    "codigo_validacao": ""
+  }
+]
