@@ -56,5 +56,4 @@
 |------------|-----|----------|
 | GitHub Copilot | Autocomplete em tempo real | ⭐⭐⭐⭐⭐ |
 | ChatGPT/GPT-4 | Geração de features completas | ⭐⭐⭐⭐⭐ |
-| Claude | Análise de código complexo | ⭐⭐⭐⭐⭐ |
 | Cursor IDE | Editor com IA integrada | ⭐⭐⭐⭐☆ |

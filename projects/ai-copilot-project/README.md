@@ -4,7 +4,7 @@
 
 ## 🎯 Objetivo do Projeto
 
-Demonstrar como utilizar Inteligência Artificial (como GitHub Copilot, ChatGPT, Claude) como copiloto no desenvolvimento de software, aumentando produtividade e mantendo qualidade.
+Demonstrar como utilizar Inteligência Artificial (como GitHub Copilot, ChatGPT) como copiloto no desenvolvimento de software, aumentando produtividade e mantendo qualidade.
 
 ## 🚀 Features Desenvolvidas com Auxílio de IA
 
@@ -19,7 +19,7 @@ Demonstrar como utilizar Inteligência Artificial (como GitHub Copilot, ChatGPT,
 ## 🛠️ Tecnologias Utilizadas
 
 - **Python 3.11+** - Linguagem principal
-- **OpenAI API / Claude API** - Integração com modelos de IA
+- **OpenAI API** - Integração com modelos de IA
 - **GitHub Copilot** - Assistente de código em tempo real
 - **AST (Abstract Syntax Trees)** - Análise de código Python
 - **Loguru** - Logging avançado
@@ -557,7 +557,6 @@ def process_data(data):
 |------------|-----|----------|
 | GitHub Copilot | Autocomplete em tempo real | ⭐⭐⭐⭐⭐ |
 | ChatGPT/GPT-4 | Geração de features completas | ⭐⭐⭐⭐⭐ |
-| Claude | Análise de código complexo | ⭐⭐⭐⭐⭐ |
 | Cursor IDE | Editor com IA integrada | ⭐⭐⭐⭐☆ |
 ```
 
