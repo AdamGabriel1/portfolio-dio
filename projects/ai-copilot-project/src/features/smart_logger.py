@@ -1,6 +1,5 @@
 """
 Smart Logger - Sistema de Logging Inteligente
-Gerado com assistência de IA (Claude/GPT-4)
 """
 
 import functools
