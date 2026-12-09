@@ -8,7 +8,7 @@ Portfolio pessoal desenvolvido como resultado da jornada na **Digital Innovation
 
 ```
 portfolio/
-├── certificates/              # 365 certificados DIO em PDF
+├── certificates/              # local, ignorado pelo Git (PDFs hospedados no portfolio-completo)
 ├── projects/                  # Projetos desenvolvidos nos cursos DIO
 │   ├── angular-blog/
 │   ├── angular-buzzfeed-quizz-clone/
@@ -201,7 +201,7 @@ A separação entre `certificados.server.ts` (usa `fs`, marcado com `import "ser
 Quando novos certificados chegarem:
 
 ```
-1. Baixar o novo PDF → colocar em certificates/
+1. Baixar o novo PDF → colocar em certificates/ (local) e publicar no portfolio-completo, que é o único repositório que hospeda os PDFs
 2. cd scripts && python gerar_catalogo.py
 3. cp certificados_dio.json ../site/public/data/
 4. cd ../site && pnpm run build  (ou o site recarrega em dev)
